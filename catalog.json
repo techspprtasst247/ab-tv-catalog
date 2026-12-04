@@ -1,0 +1,1794 @@
+{
+    "version":  1,
+    "updatedAt":  "2026-12-04T18:24:26+06:00",
+    "channels":  [
+                     {
+                         "id":  "ch-1-btv-national",
+                         "number":  1,
+                         "name":  "BTV National",
+                         "category":  "BD Government",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-2-btv-world",
+                         "number":  2,
+                         "name":  "BTV World",
+                         "category":  "BD Government",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-3-btv-chattogram",
+                         "number":  3,
+                         "name":  "BTV Chattogram",
+                         "category":  "BD Government",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-4-btv-news",
+                         "number":  4,
+                         "name":  "BTV News",
+                         "category":  "BD Government",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-5-sangsad-bangladesh-tv",
+                         "number":  5,
+                         "name":  "Sangsad Bangladesh TV",
+                         "category":  "BD Government",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-6-atn-bangla",
+                         "number":  6,
+                         "name":  "ATN Bangla",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-7-channel-i",
+                         "number":  7,
+                         "name":  "Channel i",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-8-ntv",
+                         "number":  8,
+                         "name":  "NTV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-9-rtv",
+                         "number":  9,
+                         "name":  "RTV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-10-ekushey-tv-etv",
+                         "number":  10,
+                         "name":  "Ekushey TV (ETV)",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-11-banglavision",
+                         "number":  11,
+                         "name":  "Banglavision",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-12-boishakhi-tv",
+                         "number":  12,
+                         "name":  "Boishakhi TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-13-maasranga-tv",
+                         "number":  13,
+                         "name":  "Maasranga TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-14-gazi-tv-gtv",
+                         "number":  14,
+                         "name":  "Gazi TV (GTV)",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-15-channel-9",
+                         "number":  15,
+                         "name":  "Channel 9",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-16-asian-tv",
+                         "number":  16,
+                         "name":  "Asian TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-17-sa-tv",
+                         "number":  17,
+                         "name":  "SA TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-18-my-tv",
+                         "number":  18,
+                         "name":  "My TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-19-mohona-tv",
+                         "number":  19,
+                         "name":  "Mohona TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-20-bijoy-tv",
+                         "number":  20,
+                         "name":  "Bijoy TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-21-deepto-tv",
+                         "number":  21,
+                         "name":  "Deepto TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-22-bangla-tv",
+                         "number":  22,
+                         "name":  "Bangla TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-23-nagorik-tv",
+                         "number":  23,
+                         "name":  "Nagorik TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-24-ananda-tv",
+                         "number":  24,
+                         "name":  "Ananda TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-25-global-television",
+                         "number":  25,
+                         "name":  "Global Television",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-26-green-tv",
+                         "number":  26,
+                         "name":  "Green TV",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-27-channel-s",
+                         "number":  27,
+                         "name":  "Channel S",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-28-nexus-television",
+                         "number":  28,
+                         "name":  "Nexus Television",
+                         "category":  "BD Entertainment",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-29-jamuna-tv",
+                         "number":  29,
+                         "name":  "Jamuna TV",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-30-somoy-tv",
+                         "number":  30,
+                         "name":  "Somoy TV",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-31-channel-24",
+                         "number":  31,
+                         "name":  "Channel 24",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-32-ekattor-tv",
+                         "number":  32,
+                         "name":  "Ekattor TV",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-33-independent-tv",
+                         "number":  33,
+                         "name":  "Independent TV",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-34-atn-news",
+                         "number":  34,
+                         "name":  "ATN News",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-35-dbc-news",
+                         "number":  35,
+                         "name":  "DBC News",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-36-news24",
+                         "number":  36,
+                         "name":  "News24",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-37-desh-tv",
+                         "number":  37,
+                         "name":  "Desh TV",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-38-ekhon-tv",
+                         "number":  38,
+                         "name":  "Ekhon TV",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-39-channel-one",
+                         "number":  39,
+                         "name":  "Channel One",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-40-star-news",
+                         "number":  40,
+                         "name":  "Star News",
+                         "category":  "BD News",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-41-duronto-tv",
+                         "number":  41,
+                         "name":  "Duronto TV",
+                         "category":  "BD Kids \u0026 Others",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-42-t-sports",
+                         "number":  42,
+                         "name":  "T Sports",
+                         "category":  "BD Kids \u0026 Others",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-43-gaan-bangla",
+                         "number":  43,
+                         "name":  "Gaan Bangla",
+                         "category":  "BD Kids \u0026 Others",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-44-islamic-tv",
+                         "number":  44,
+                         "name":  "Islamic TV",
+                         "category":  "BD Kids \u0026 Others",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-45-cartoon-network",
+                         "number":  45,
+                         "name":  "Cartoon Network",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-46-cartoon-network-hd",
+                         "number":  46,
+                         "name":  "Cartoon Network HD+",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-47-pogo",
+                         "number":  47,
+                         "name":  "Pogo",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-48-nickelodeon-nick",
+                         "number":  48,
+                         "name":  "Nickelodeon (Nick)",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-49-nick-hd",
+                         "number":  49,
+                         "name":  "Nick HD+",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-50-nick-jr",
+                         "number":  50,
+                         "name":  "Nick Jr.",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-51-nicktoons",
+                         "number":  51,
+                         "name":  "Nicktoons",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-52-disney-channel",
+                         "number":  52,
+                         "name":  "Disney Channel",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-53-disney-junior",
+                         "number":  53,
+                         "name":  "Disney Junior",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-54-disney-international-hd",
+                         "number":  54,
+                         "name":  "Disney International HD",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-55-discovery-kids",
+                         "number":  55,
+                         "name":  "Discovery Kids",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-56-sony-yay",
+                         "number":  56,
+                         "name":  "Sony YAY!",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-57-hungama-tv",
+                         "number":  57,
+                         "name":  "Hungama TV",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-58-super-hungama",
+                         "number":  58,
+                         "name":  "Super Hungama",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-59-cbeebies",
+                         "number":  59,
+                         "name":  "CBeebies",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-60-cbbc",
+                         "number":  60,
+                         "name":  "CBBC",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-61-babytv",
+                         "number":  61,
+                         "name":  "BabyTV",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-62-babyfirst",
+                         "number":  62,
+                         "name":  "BabyFirst",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-63-boomerang",
+                         "number":  63,
+                         "name":  "Boomerang",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-64-cartoonito",
+                         "number":  64,
+                         "name":  "Cartoonito",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-65-tiny-pop",
+                         "number":  65,
+                         "name":  "Tiny Pop",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-66-pop",
+                         "number":  66,
+                         "name":  "POP",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-67-pbs-kids",
+                         "number":  67,
+                         "name":  "PBS Kids",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-68-universal-kids",
+                         "number":  68,
+                         "name":  "Universal Kids",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-69-dreamworks-channel",
+                         "number":  69,
+                         "name":  "DreamWorks Channel",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-70-etv-bal-bharat",
+                         "number":  70,
+                         "name":  "ETV Bal Bharat",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-71-sun-kids",
+                         "number":  71,
+                         "name":  "Sun Kids",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-72-spacetoon",
+                         "number":  72,
+                         "name":  "Spacetoon",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-73-buddystar-hd",
+                         "number":  73,
+                         "name":  "BuddyStar HD",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-74-moonbug-kids",
+                         "number":  74,
+                         "name":  "Moonbug Kids",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-75-zoomoo",
+                         "number":  75,
+                         "name":  "ZooMoo",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-76-da-vinci",
+                         "number":  76,
+                         "name":  "Da Vinci",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-77-jimjam",
+                         "number":  77,
+                         "name":  "JimJam",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-78-duck-tv",
+                         "number":  78,
+                         "name":  "Duck TV",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-79-kids-tv",
+                         "number":  79,
+                         "name":  "Kids TV",
+                         "category":  "Kids",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-80-t-sports",
+                         "number":  80,
+                         "name":  "T Sports",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-81-t-sports-hd",
+                         "number":  81,
+                         "name":  "T Sports HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-82-gazi-tv-gtv",
+                         "number":  82,
+                         "name":  "Gazi TV (GTV)",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-83-star-sports-1",
+                         "number":  83,
+                         "name":  "Star Sports 1",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-84-star-sports-1-hd",
+                         "number":  84,
+                         "name":  "Star Sports 1 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-85-star-sports-2",
+                         "number":  85,
+                         "name":  "Star Sports 2",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-86-star-sports-2-hd",
+                         "number":  86,
+                         "name":  "Star Sports 2 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-87-star-sports-3",
+                         "number":  87,
+                         "name":  "Star Sports 3",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-88-star-sports-1-hindi",
+                         "number":  88,
+                         "name":  "Star Sports 1 Hindi",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-89-star-sports-1-hindi-hd",
+                         "number":  89,
+                         "name":  "Star Sports 1 Hindi HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-90-star-sports-select-1",
+                         "number":  90,
+                         "name":  "Star Sports Select 1",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-91-star-sports-select-1-hd",
+                         "number":  91,
+                         "name":  "Star Sports Select 1 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-92-star-sports-select-2",
+                         "number":  92,
+                         "name":  "Star Sports Select 2",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-93-star-sports-select-2-hd",
+                         "number":  93,
+                         "name":  "Star Sports Select 2 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-94-star-sports-khel",
+                         "number":  94,
+                         "name":  "Star Sports Khel",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-95-sony-sports-ten-1",
+                         "number":  95,
+                         "name":  "Sony Sports Ten 1",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-96-sony-sports-ten-1-hd",
+                         "number":  96,
+                         "name":  "Sony Sports Ten 1 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-97-sony-sports-ten-2",
+                         "number":  97,
+                         "name":  "Sony Sports Ten 2",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-98-sony-sports-ten-2-hd",
+                         "number":  98,
+                         "name":  "Sony Sports Ten 2 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-99-sony-sports-ten-3",
+                         "number":  99,
+                         "name":  "Sony Sports Ten 3",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-100-sony-sports-ten-3-hd",
+                         "number":  100,
+                         "name":  "Sony Sports Ten 3 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-101-sony-sports-ten-4",
+                         "number":  101,
+                         "name":  "Sony Sports Ten 4",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-102-sony-sports-ten-5",
+                         "number":  102,
+                         "name":  "Sony Sports Ten 5",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-103-sony-sports-ten-5-hd",
+                         "number":  103,
+                         "name":  "Sony Sports Ten 5 HD",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-104-dd-sports",
+                         "number":  104,
+                         "name":  "DD Sports",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-105-eurosport-india",
+                         "number":  105,
+                         "name":  "Eurosport India",
+                         "category":  "Sports (BD \u0026 India)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-106-ptv-sports",
+                         "number":  106,
+                         "name":  "PTV Sports",
+                         "category":  "Sports (PK \u0026 SL)",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-107-a-sports-hd",
+                         "number":  107,
+                         "name":  "A Sports HD",
+                         "category":  "Sports (PK \u0026 SL)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-108-geo-super",
+                         "number":  108,
+                         "name":  "Geo Super",
+                         "category":  "Sports (PK \u0026 SL)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-109-ten-sports-pakistan",
+                         "number":  109,
+                         "name":  "Ten Sports Pakistan",
+                         "category":  "Sports (PK \u0026 SL)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-110-supreme-sports",
+                         "number":  110,
+                         "name":  "Supreme Sports",
+                         "category":  "Sports (PK \u0026 SL)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-111-sky-sports-main-event",
+                         "number":  111,
+                         "name":  "Sky Sports Main Event",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-112-sky-sports-cricket",
+                         "number":  112,
+                         "name":  "Sky Sports Cricket",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-113-sky-sports-premier-league",
+                         "number":  113,
+                         "name":  "Sky Sports Premier League",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-114-sky-sports-football",
+                         "number":  114,
+                         "name":  "Sky Sports Football",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-115-sky-sports-f1",
+                         "number":  115,
+                         "name":  "Sky Sports F1",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-116-sky-sports-golf",
+                         "number":  116,
+                         "name":  "Sky Sports Golf",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-117-sky-sports-tennis",
+                         "number":  117,
+                         "name":  "Sky Sports Tennis",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-118-sky-sports-racing",
+                         "number":  118,
+                         "name":  "Sky Sports Racing",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-119-sky-sports-news",
+                         "number":  119,
+                         "name":  "Sky Sports News",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-120-tnt-sports-1",
+                         "number":  120,
+                         "name":  "TNT Sports 1",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-121-tnt-sports-2",
+                         "number":  121,
+                         "name":  "TNT Sports 2",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-122-tnt-sports-3",
+                         "number":  122,
+                         "name":  "TNT Sports 3",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-123-tnt-sports-4",
+                         "number":  123,
+                         "name":  "TNT Sports 4",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-124-espn",
+                         "number":  124,
+                         "name":  "ESPN",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-125-espn-2",
+                         "number":  125,
+                         "name":  "ESPN 2",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-126-espn-deportes",
+                         "number":  126,
+                         "name":  "ESPN Deportes",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-127-espnu",
+                         "number":  127,
+                         "name":  "ESPNU",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-128-espnews",
+                         "number":  128,
+                         "name":  "ESPNews",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-129-fox-sports-1",
+                         "number":  129,
+                         "name":  "Fox Sports 1",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-130-fox-sports-2",
+                         "number":  130,
+                         "name":  "Fox Sports 2",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-131-bein-sports-1",
+                         "number":  131,
+                         "name":  "beIN Sports 1",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  true,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-132-bein-sports-2",
+                         "number":  132,
+                         "name":  "beIN Sports 2",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-133-bein-sports-3",
+                         "number":  133,
+                         "name":  "beIN Sports 3",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-134-bein-sports-4",
+                         "number":  134,
+                         "name":  "beIN Sports 4",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-135-bein-sports-5",
+                         "number":  135,
+                         "name":  "beIN Sports 5",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-136-bein-sports-6",
+                         "number":  136,
+                         "name":  "beIN Sports 6",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-137-bein-sports-7",
+                         "number":  137,
+                         "name":  "beIN Sports 7",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-138-bein-sports-8",
+                         "number":  138,
+                         "name":  "beIN Sports 8",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-139-bein-sports-9",
+                         "number":  139,
+                         "name":  "beIN Sports 9",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-140-bein-sports-news",
+                         "number":  140,
+                         "name":  "beIN Sports News",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-141-supersport-cricket",
+                         "number":  141,
+                         "name":  "SuperSport Cricket",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-142-supersport-football",
+                         "number":  142,
+                         "name":  "SuperSport Football",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-143-supersport-premier-league",
+                         "number":  143,
+                         "name":  "SuperSport Premier League",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-144-supersport-grandstand",
+                         "number":  144,
+                         "name":  "SuperSport Grandstand",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-145-supersport-rugby",
+                         "number":  145,
+                         "name":  "SuperSport Rugby",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-146-supersport-tennis",
+                         "number":  146,
+                         "name":  "SuperSport Tennis",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-147-supersport-golf",
+                         "number":  147,
+                         "name":  "SuperSport Golf",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-148-eurosport-1",
+                         "number":  148,
+                         "name":  "Eurosport 1",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-149-eurosport-2",
+                         "number":  149,
+                         "name":  "Eurosport 2",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-150-willow-tv",
+                         "number":  150,
+                         "name":  "Willow TV",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-151-willow-xtra",
+                         "number":  151,
+                         "name":  "Willow Xtra",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-152-nba-tv",
+                         "number":  152,
+                         "name":  "NBA TV",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-153-nfl-network",
+                         "number":  153,
+                         "name":  "NFL Network",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-154-mlb-network",
+                         "number":  154,
+                         "name":  "MLB Network",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-155-nhl-network",
+                         "number":  155,
+                         "name":  "NHL Network",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-156-golf-channel",
+                         "number":  156,
+                         "name":  "Golf Channel",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-157-tennis-channel",
+                         "number":  157,
+                         "name":  "Tennis Channel",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-158-abu-dhabi-sports-1",
+                         "number":  158,
+                         "name":  "Abu Dhabi Sports 1",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-159-abu-dhabi-sports-2",
+                         "number":  159,
+                         "name":  "Abu Dhabi Sports 2",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-160-dubai-sports-1",
+                         "number":  160,
+                         "name":  "Dubai Sports 1",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-161-dubai-sports-2",
+                         "number":  161,
+                         "name":  "Dubai Sports 2",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "ch-162-al-kass-sports",
+                         "number":  162,
+                         "name":  "Al Kass Sports",
+                         "category":  "Sports (International)",
+                         "logoUrl":  "",
+                         "isFeatured":  false,
+                         "streamUrls":  [
+
+                                        ]
+                     }
+                 ],
+    "matches":  [
+
+                ],
+    "movies":  [
+
+               ]
+}
